@@ -39,22 +39,16 @@ namespace NetworkSpeedWpf
         private void MainWindow_Activated(object sender, EventArgs e)
         {
             Topmost = true;
-            //Show();
-            //Activate();
         }
 
         private void MainWindow_Deactivated(object sender, EventArgs e)
         {
             Topmost = true;
-            //Show();
-            //Activate();
         }
 
         private void MainWindow_LostFocus(object sender, RoutedEventArgs e)
         {
             Topmost = true;
-            //Show();
-            //Activate();
         }
 
         private void MainWindow_Load(object sender, RoutedEventArgs e)
